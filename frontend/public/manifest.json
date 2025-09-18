@@ -1,0 +1,13 @@
+{
+  "name": "AgriSense AI",
+  "short_name": "AgriSense",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#177245",
+  "icons": [
+    { "src": "/logo.png", "sizes": "256x256", "type": "image/png" }
+  ]
+}
+
+
